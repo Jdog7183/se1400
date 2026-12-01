@@ -1,7 +1,7 @@
 * {box-sizing: border-box; width: 100%}
 
 #wrapper {display: grid; grid-template-columns: minmax(0px, 1fr) repeat(6,
-minmax(0,150px)) minmax(0px, 1fr); grid-template-rows: auto;}
+minmax(0,175px)) minmax(0px, 1fr);}
 
 html, body {margin: 0; padding: 0;}
 
