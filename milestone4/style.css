@@ -1,10 +1,12 @@
+* {box-sizing: border-box}
 html, body {
     margin: 0;
     width: 100%;
+    padding: 0;
     font-family: Arial, sans-serif;
 } 
 
-.full-grid {
+.design-grid {
     display: grid;
     grid-template: auto / minmax(0px, 1fr)repeat(6, minmax(0, 175px))
     minmax(0px, 1fr);
@@ -12,34 +14,53 @@ html, body {
 align-content: start;
 min-height: 100vh;
 width: 100%;
+margin: 0;
+padding: 0;
 gap: 0;
 }
 
-header, section {
-    grid-area: auto 1 auto -1;
-    display: flex;
-    place-items: center;
-    align-content: center;
-    padding: 2rem;}
+.design-grid > * {
+    grid-area: auto / 1 / auto / -1;
+    }
+    
+    .header, section {
+        text-align: center;
+        padding: 2rem;
+    }
 
     .red-grid-header {
         background-color: #ef6b6b;
-        padding: 1rem;
-    }
+        padding: 1rem; text-align: center; width: 100%; margin: 0;}
 
     .yellow-grid-section {background-color: #ddef76;
-        padding: 8rem 2rem; }
+        padding: 8rem 2rem; text-align: center; width: 100%; margin 0;}
         
         .Find-Yours-NOW {background-color: #68e879;
-        padding: 4rem 2rem;}
+        padding: 4rem .5rem; text-align: center; width: 100%; margin: 0}
 
         .Featured-games-header, .Search-by-genre {
-            background-color: #b56acb;
-        }
+            background-color: #b56acb; text-align: center; width: 100%; margin: 0;
+        padding: 15px 11px}
 
-        .Featured-game-cards, .four-genres{
+        .four-genres{
             background-color: #79b0df;
-            padding: 6rem 2rem;
-        }
+            padding: 4rem 2rem;
+            text-align: center; width: 100%; margin: 0;}
+        .Featured-game-content{
+            display: flex; flex-direction: row; align-items: stretch; 
+            width: 100%; gap: 0rem; padding: 0; width: 100%; margin: 0;}
+        .Featured-game-card1{
+            flex: 1;
+           min-width: 0;
+            background-color: #79b0df;
+            padding: 5rem 2rem;
+            text-align: center; width: 100%; margin: 0;}
+        .Featured-game-card2{
+            flex: 1;
+            min-width: 0;
+            background-color: #79b0df;
+            padding: 5rem 2rem;
+            text-align: center; width: 100%; margin: 0;}
+
 
 
