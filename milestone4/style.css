@@ -1,66 +1,67 @@
-* {box-sizing: border-box}
-html, body {
-    margin: 0;
+* {box-sizing: border-box; width: 100%}
+
+#wrapper {display: grid; grid-template-columns: minmax(0px, 1fr) repeat(6,
+minmax(0,150px)) minmax(0px, 1fr); grid-template-rows: auto;}
+
+html, body {margin: 0; padding: 0;}
+
+.red-Playastorygame-header {
+    background-color: red;
+    grid-column: 1 / 10;
+    grid-row: 1;
+    text-align: center;
     width: 100%;
-    padding: 0;
-    font-family: Arial, sans-serif;
-} 
+height: 60px;
+border-bottom: 3px solid #000000;}
 
-.design-grid {
-    display: grid;
-    grid-template: auto / minmax(0px, 1fr)repeat(6, minmax(0, 175px))
-    minmax(0px, 1fr);
-    grid-template-rows: auto;
-align-content: start;
-min-height: 100vh;
-width: 100%;
-margin: 0;
-padding: 0;
-gap: 0;
+    .Yellow-game-banner {
+    background-color: yellow;
+    grid-column: 1 / 10;
+    grid-row: 2;
+    height: 250px;
+    text-align: center; 
+border-bottom: 3px solid #000000}
+.FIND-YOURS-NOW {
+    background-color: greenyellow;
+    grid-column: 1 / 10;
+    grid-row: 3;
+    text-align: center;
+height: 90px;
+border-bottom: 3px solid #000000 }
+
+    .Featured-games-section-header {background-color: purple; 
+    grid-column: 1 / 10;
+ grid-row: 4; text-align: center;
+ border-bottom: 1.5px solid #000000;
+ height: 70px;
+ 
 }
-
-.design-grid > * {
-    grid-area: auto / 1 / auto / -1;
+.Featured-game-card-left {
+    grid-column: 1 / 5;
+    grid-row: 5;
+    text-align: center;
+    background-color: blue;
+    height: 170px;
+    border: 2px solid #000000;
+}
+.Featured-game-card-right {
+    grid-column: 5 / 10;
+    grid-row: 5;
+    background-color: blue;
+    text-align: center;
+    border: 2px solid #000000
     }
-    
-    .header, section {
-        text-align: center;
-        padding: 2rem;
-    }
-
-    .red-grid-header {
-        background-color: #ef6b6b;
-        padding: 1rem; text-align: center; width: 100%; margin: 0;}
-
-    .yellow-grid-section {background-color: #ddef76;
-        padding: 8rem 2rem; text-align: center; width: 100%; margin 0;}
-        
-        .Find-Yours-NOW {background-color: #68e879;
-        padding: 4rem .5rem; text-align: center; width: 100%; margin: 0}
-
-        .Featured-games-header, .Search-by-genre {
-            background-color: #b56acb; text-align: center; width: 100%; margin: 0;
-        padding: 15px 11px}
-
-        .four-genres{
-            background-color: #79b0df;
-            padding: 4rem 2rem;
-            text-align: center; width: 100%; margin: 0;}
-        .Featured-game-content{
-            display: flex; flex-direction: row; align-items: stretch; 
-            width: 100%; gap: 0rem; padding: 0; width: 100%; margin: 0;}
-        .Featured-game-card1{
-            flex: 1;
-           min-width: 0;
-            background-color: #79b0df;
-            padding: 5rem 2rem;
-            text-align: center; width: 100%; margin: 0;}
-        .Featured-game-card2{
-            flex: 1;
-            min-width: 0;
-            background-color: #79b0df;
-            padding: 5rem 2rem;
-            text-align: center; width: 100%; margin: 0;}
-
-
-
+.search-by-genre {
+    grid-column: 1 / 10;
+    grid-row: 6;
+    text-align: center;
+    background-color: purple;
+    border-bottom: 3px solid #000000 
+}
+.Pick-your-genre { grid-column: 1 / 10;
+    background-color: blue;
+    grid-row: 7;
+    text-align: center;
+    height: 200px;
+    border-bottom: 3px solid #000000
+}
